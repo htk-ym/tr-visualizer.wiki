@@ -103,9 +103,19 @@ classDiagram
     * 行のタイトル
   * rowColorAtomFamily(string, TRRowsState.rowIDsAtom)
     * 行の時間帯バーのカラーコード
+  * draggingBarIndexAtomFamily(number, TRRowsState.rowIDsAtom)
+    * ドラッグされている行ID
+  * draggingBarAtomFamily(boolean, TRRowsState.rowIDsAtom)
+    * バーがドラッグ状態か？
+  * draggingBarRightAtomFamily(boolean, TRRowsState.rowIDsAtom)
+    * バーの右端がドラッグ状態か？
+  * draggingBarLeftAtomFamily(boolean, TRRowsState.rowIDsAtom)
+    * バーの左端がドラッグ状態か？
+  * draggingBarOriginXAtomFamily(number, TRRowsState.rowIDsAtom)
+    * 時間帯バーの操作時にドラッグ開始時のX座標
 * SelectorFamily
-  * rowTimeRangeSelector(number[], TRRowsState.rowIDsAtom)
-    * set時に計算定義に則って関連するrowTimeRangeAtomFamilyアイテムを再帰的に更新する
+  * **rowTimeRangeSelector(number[], TRRowsState.rowIDsAtom)**
+    * set時に計算定義に則って関連するrowTimeRangeAtomFamilyアイテムを再帰的に更新するメイン処理
   * rowNameSelector(string, TRRowsState.rowIDsAtom)
     * 特に処理なし、冗長かもしれないので削除するかもしれない
   * rowColorSelector(string, TRRowsState.rowIDsAtom)
